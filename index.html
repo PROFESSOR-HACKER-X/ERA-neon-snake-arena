@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neon Snake Arena — ERA | CODE X</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="wrap">
+<header><div class="badge">★ ERA | CODE X · BROWSER GAME</div><h1>Neon Snake <span>Arena</span></h1>
+<p class="sub">Eat the orbs, grow longer, dodge the walls and your own tail. Arrow keys, WASD, swipe, or the on-screen pad.</p></header>
+
+<section class="stats">
+<div class="stat"><label>Score</label><strong id="score">0</strong></div>
+<div class="stat"><label>Best</label><strong id="best">0</strong></div>
+<div class="stat"><label>Length</label><strong id="length">3</strong></div>
+<div class="stat"><label>Speed</label><strong id="speedLabel">Normal</strong></div>
+</section>
+
+<section class="card arena-card">
+<div class="arena"><canvas id="game" width="400" height="400" aria-label="Snake game board"></canvas>
+<div id="overlay" class="overlay"><h2 id="overlayTitle">Ready?</h2><p id="overlayText">Press Start, then steer with keys, swipe or the pad.</p>
+<button id="overlayBtn" class="btn primary">▶ Start Game</button></div></div>
+
+<div class="controls">
+<label class="field">Speed level
+<select id="speed"><option value="180">Chill</option><option value="130" selected>Normal</option><option value="90">Fast</option><option value="60">Turbo</option></select></label>
+<button id="pauseBtn" class="btn">❚❚ Pause</button>
+<button id="restartBtn" class="btn">↻ Restart</button>
+</div>
+
+<div class="dpad" aria-label="Direction pad">
+<span></span><button data-dir="up" aria-label="Up">▲</button><span></span>
+<button data-dir="left" aria-label="Left">◀</button><button data-dir="down" aria-label="Down">▼</button><button data-dir="right" aria-label="Right">▶</button>
+</div>
+<p class="hint">Space = pause · Enter = restart · Swipe on the board works too</p>
+</section>
+
+<footer><p>DEVELOPER : PROFESSOR | PARI</p><p>TEAM : ERA | FAMILY</p>
+<a class="join" href="https://whatsapp.com/channel/0029VbBGjOwHLHQS9vUIIl27" target="_blank" rel="noopener">★ Join WhatsApp Channel</a></footer>
+</main><script src="script.js"></script></body></html>
